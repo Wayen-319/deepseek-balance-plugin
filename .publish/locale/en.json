@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek API balance",
+    "description": "Shows your DeepSeek API account balance in the message composer toolbar and refreshes it automatically. Click the amount to see topped-up and granted credit, refresh now, or paste an API key. The key stays in the local credentials store, is never shown in full, and is never sent to the model."
+  }
+}
